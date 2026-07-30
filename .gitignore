@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+Clients_log.json
+Totals_log.json
+Errors_log.json
+
+# Database file
+ClientTriggerDB.db
+
+# VS Code
+.vscode/
+cspell.json
+
+# Files used to create event files
+SetupFiles/
